@@ -1,0 +1,2841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khulna Association - Template</title>
+    <!-- Add your custom favicon here -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts - Replace with your preferred fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <!-- Replace with your logo -->
+                <img src="assets/khulna_Logo.png" alt="Khulna Association Logo" class="logo">
+                <h1>Khulna Association</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#members" class="nav-link">Members</a></li>
+                   <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#committee" class="nav-link">Committee</a></li>
+                <li><a href="#events" class="nav-link">Events</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Add your background image here -->
+        <div class="hero-background" style="background-image: url('assets/hero-bg.jpg');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Khulna Association</h1>
+            <p>Building Community, Preserving Heritage</p>
+            <div class="hero-buttons">
+                <a href="#members" class="btn btn-primary">View Members</a>
+                <a href="#contact" class="btn btn-secondary">Join Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Us</h2>
+                <p class="section-subtitle">Learn more about our association</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Our Mission</h3>
+                    <p>Add your mission statement here. This is where you describe the purpose and goals of your Khulna Association.</p>
+                    <h3>Our Vision</h3>
+                    <p>Add your vision statement here. Describe what you hope to achieve in the future.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>500+</h3>
+                            <p>Members</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>50+</h3>
+                            <p>Events</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>10+</h3>
+                            <p>Years</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <!-- Replace with your about image -->
+                    <img src="assets/about-image.jpg" alt="About Khulna Association">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Members Section -->
+    <section id="members" class="members-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Members</h2>
+                <p class="section-subtitle">Meet our valued community members</p>
+            </div>
+            
+            <!-- Search and Filter -->
+            <div class="search-filter">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search members...">
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Members</button>
+                    <button class="filter-btn" data-filter="committee">Committee</button>
+                    <button class="filter-btn" data-filter="general">General</button>
+                </div>
+            </div>
+
+            <!-- Members Grid -->
+            <div class="members-grid" id="membersGrid">
+                <!-- Member cards will be dynamically generated -->
+            </div>
+
+            <!-- Load More -->
+            <div class="load-more-container">
+                <button class="load-more-btn" id="loadMoreBtn">Load More Members</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Committee Section -->
+    <section id="committee" class="committee-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Executive Committee</h2>
+                <p class="section-subtitle">Meet our leadership team</p>
+            </div>
+            <div class="committee-grid" id="committeeGrid">
+                <!-- Committee cards will be dynamically generated -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Upcoming Events</h2>
+                <p class="section-subtitle">Join us for our community events</p>
+            </div>
+            <div class="events-grid">
+                <div class="event-card">
+                    <div class="event-image">
+                        <!-- Replace with event image -->
+                        <img src="assets/event1.jpg" alt="Event 1">
+                    </div>
+                    <div class="event-content">
+                        <div class="event-date">
+                            <span class="day">15</span>
+                            <span class="month">JAN</span>
+                        </div>
+                        <h3>Annual Meeting 2024</h3>
+                        <p>Join us for our annual general meeting and community gathering.</p>
+                        <div class="event-details">
+                            <span><i class="fas fa-clock"></i> 6:00 PM</span>
+                            <span><i class="fas fa-map-marker-alt"></i> Community Hall</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="event-card">
+                    <div class="event-image">
+                        <!-- Replace with event image -->
+                        <img src="assets/event2.jpg" alt="Event 2">
+                    </div>
+                    <div class="event-content">
+                        <div class="event-date">
+                            <span class="day">28</span>
+                            <span class="month">JAN</span>
+                        </div>
+                        <h3>Cultural Festival</h3>
+                        <p>Celebrate our rich cultural heritage with music, food, and performances.</p>
+                        <div class="event-details">
+                            <span><i class="fas fa-clock"></i> 10:00 AM</span>
+                            <span><i class="fas fa-map-marker-alt"></i> City Park</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Enhanced Gallery Section -->
+<section id="gallery-info" class="gallery-section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Member Gallery</h2>
+            <p class="section-subtitle">Hover over images to see member details</p>
+        </div>
+        <div class="gallery-grid">
+
+  <!-- Member 3: Kanok Faisal Haque -->
+            <div class="gallery-item" data-member-id="3">
+                <div class="image-container">
+                    <img src="assets/kanok_001.png" alt="Kanok Faisal Haque">
+                </div>
+                <div class="gallery-overlay">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="member-info-panel">
+                    <div class="member-info-content">
+                        <div class="member-header">
+                            <div class="member-avatar">
+                                <img src="assets/kanok_001.png" alt="Kanok Faisal Haque">
+                            </div>
+                            <div class="member-title">
+                                <h3>Kanok Faisal Haque</h3>
+                                <p class="member-position">Member</p>
+                            </div>
+                        </div>
+                        <div class="member-details">
+                            <div class="detail-item">
+                                <i class="fas fa-id-card"></i>
+                                <div>
+                                    <span class="detail-label">Registration</span>
+                                    <span class="detail-value">202204013</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <span class="detail-label">Phone</span>
+                                    <span class="detail-value">01581130808</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <span class="detail-label">Email</span>
+                                    <span class="detail-value">kanokfaishalhaque018@gmail.com</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <span class="detail-label">Permanent Address</span>
+                                    <span class="detail-value">Chuadanga, Alamdanga</span>
+                                </div>
+                            </div>
+                            <!-- add nothig  -->
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <span class="detail-label">Current Address</span>
+                                    <span class="detail-value">Rajur Bazar, Neteokona Sadar</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <div>
+                                    <span class="detail-label">Department</span>
+                                    <span class="detail-value">CSE</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-calendar"></i>
+                                <div>
+                                    <span class="detail-label">Session</span>
+                                    <span class="detail-value">2022-23</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-venus-mars"></i>
+                                <div>
+                                    <span class="detail-label">Gender</span>
+                                    <span class="detail-value">Male</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-tint"></i>
+                                <div>
+                                    <span class="detail-label">Blood Group</span>
+                                    <span class="detail-value">O+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+         
+            <!-- Member 2: Shemul Hossen -->
+            <div class="gallery-item" data-member-id="2">
+                <div class="image-container">
+                    <img src="assets/gallery2.jpg" alt="Shemul Hossen">
+                </div>
+                <div class="gallery-overlay">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="member-info-panel">
+                    <div class="member-info-content">
+                        <div class="member-header">
+                            <div class="member-avatar">
+                                <img src="assets/gallery2.jpg" alt="Shemul Hossen">
+                            </div>
+                            <div class="member-title">
+                                <h3>Shemul Hossen</h3>
+                                <p class="member-position">Member</p>
+                            </div>
+                        </div>
+                        <div class="member-details">
+                            <div class="detail-item">
+                                <i class="fas fa-id-card"></i>
+                                <div>
+                                    <span class="detail-label">Registration</span>
+                                    <span class="detail-value">202104030</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <span class="detail-label">Phone</span>
+                                    <span class="detail-value">Not provided</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <span class="detail-label">Email</span>
+                                    <span class="detail-value">shemulhossen2004@gmail.com</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <span class="detail-label">Permanent Address</span>
+                                    <span class="detail-value">Jessore Sadar, Rajurbazar</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <span class="detail-label">Current Address</span>
+                                    <span class="detail-value">Netrokona</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <div>
+                                    <span class="detail-label">Department</span>
+                                    <span class="detail-value">CSE</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-calendar"></i>
+                                <div>
+                                    <span class="detail-label">Session</span>
+                                    <span class="detail-value">2021-22</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-venus-mars"></i>
+                                <div>
+                                    <span class="detail-label">Gender</span>
+                                    <span class="detail-value">Male</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-tint"></i>
+                                <div>
+                                    <span class="detail-label">Blood Group</span>
+                                    <span class="detail-value">B+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+          
+
+               <!-- Member 1: Yeaseer Arafat -->
+            <div class="gallery-item" data-member-id="1">
+                <div class="image-container">
+                    <img src="assets/yeaseer_arafat.jpg" alt="Yeaseer Arafat">
+                </div>
+                <div class="gallery-overlay">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="member-info-panel">
+                    <div class="member-info-content">
+                        <div class="member-header">
+                            <div class="member-avatar">
+                                <img src="assets/yeaseer_arafat.jpg" alt="Yeaseer Arafat">
+                            </div>
+                            <div class="member-title">
+                                <h3>Yeaseer Arafat</h3>
+                                <p class="member-position">Member</p>
+                            </div>
+                        </div>
+                        <div class="member-details">
+                            <div class="detail-item">
+                                <i class="fas fa-id-card"></i>
+                                <div>
+                                    <span class="detail-label">Registration</span>
+                                    <span class="detail-value">202004012</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <span class="detail-label">Phone</span>
+                                    <span class="detail-value">Not provided</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <span class="detail-label">Email</span>
+                                    <span class="detail-value">yeaseerarafat185@gmail.com</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <span class="detail-label">Permanent Address</span>
+                                    <span class="detail-value">Mongla, Bagerhat</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <span class="detail-label">Current Address</span>
+                                    <span class="detail-value">Satpai</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <div>
+                                    <span class="detail-label">Department</span>
+                                    <span class="detail-value">CSE</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-calendar"></i>
+                                <div>
+                                    <span class="detail-label">Session</span>
+                                    <span class="detail-value">2020-21</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-venus-mars"></i>
+                                <div>
+                                    <span class="detail-label">Gender</span>
+                                    <span class="detail-value">Male</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-tint"></i>
+                                <div>
+                                    <span class="detail-label">Blood Group</span>
+                                    <span class="detail-value">O+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!-- Member 4: Md Zuel Rana -->
+            <div class="gallery-item" data-member-id="4">
+                <div class="image-container">
+                    <img src="assets/gallery3.jpg" alt="Md Zuel Rana">
+                </div>
+                <div class="gallery-overlay">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="member-info-panel">
+                    <div class="member-info-content">
+                        <div class="member-header">
+                            <div class="member-avatar">
+                                <img src="assets/gallery3.jpg" alt="Md Zuel Rana">
+                            </div>
+                            <div class="member-title">
+                                <h3>Md Zuel Rana</h3>
+                                <p class="member-position">Member</p>
+                            </div>
+                        </div>
+                        <div class="member-details">
+                            <div class="detail-item">
+                                <i class="fas fa-id-card"></i>
+                                <div>
+                                    <span class="detail-label">Registration</span>
+                                    <span class="detail-value">202204011</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <span class="detail-label">Phone</span>
+                                    <span class="detail-value">Not provided</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <span class="detail-label">Email</span>
+                                    <span class="detail-value">juelranajr111@gmail.com</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <span class="detail-label">Permanent Address</span>
+                                    <span class="detail-value">Moheshpur, Jhenaidah</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <span class="detail-label">Current Address</span>
+                                    <span class="detail-value">Rajur Bajar, Netrokona</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <div>
+                                    <span class="detail-label">Department</span>
+                                    <span class="detail-value">CSE</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-calendar"></i>
+                                <div>
+                                    <span class="detail-label">Session</span>
+                                    <span class="detail-value">2022-23</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-venus-mars"></i>
+                                <div>
+                                    <span class="detail-label">Gender</span>
+                                    <span class="detail-value">Male</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-tint"></i>
+                                <div>
+                                    <span class="detail-label">Blood Group</span>
+                                    <span class="detail-value">O+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Member 5: Md. Arif Hossain -->
+            <div class="gallery-item" data-member-id="5">
+                <div class="image-container">
+                    <img src="assets/gallery4.jpg" alt="Md. Arif Hossain">
+                </div>
+                <div class="gallery-overlay">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="member-info-panel">
+                    <div class="member-info-content">
+                        <div class="member-header">
+                            <div class="member-avatar">
+                                <img src="assets/gallery4.jpg" alt="Md. Arif Hossain">
+                            </div>
+                            <div class="member-title">
+                                <h3>Md. Arif Hossain</h3>
+                                <p class="member-position">Member</p>
+                            </div>
+                        </div>
+                        <div class="member-details">
+                            <div class="detail-item">
+                                <i class="fas fa-id-card"></i>
+                                <div>
+                                    <span class="detail-label">Registration</span>
+                                    <span class="detail-value">202204014</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <span class="detail-label">Phone</span>
+                                    <span class="detail-value">Not provided</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <span class="detail-label">Email</span>
+                                    <span class="detail-value">mdarifhossainhridoy2004@gmail.com</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <span class="detail-label">Permanent Address</span>
+                                    <span class="detail-value">Boyra Bajar, Khulna</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <span class="detail-label">Current Address</span>
+                                    <span class="detail-value">Satpay</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <div>
+                                    <span class="detail-label">Department</span>
+                                    <span class="detail-value">CSE</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-calendar"></i>
+                                <div>
+                                    <span class="detail-label">Session</span>
+                                    <span class="detail-value">2022-23</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-venus-mars"></i>
+                                <div>
+                                    <span class="detail-label">Gender</span>
+                                    <span class="detail-value">Male</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-tint"></i>
+                                <div>
+                                    <span class="detail-label">Blood Group</span>
+                                    <span class="detail-value">A+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Member 6: Md. Samrat Hosaain Rabbi -->
+            <div class="gallery-item" data-member-id="6">
+                <div class="image-container">
+                    <img src="assets/gallery5.jpg" alt="Md. Samrat Hosaain Rabbi">
+                </div>
+                <div class="gallery-overlay">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="member-info-panel">
+                    <div class="member-info-content">
+                        <div class="member-header">
+                            <div class="member-avatar">
+                                <img src="assets/gallery5.jpg" alt="Md. Samrat Hosaain Rabbi">
+                            </div>
+                            <div class="member-title">
+                                <h3>Md. Samrat Hosaain Rabbi</h3>
+                                <p class="member-position">Member</p>
+                            </div>
+                        </div>
+                        <div class="member-details">
+                            <div class="detail-item">
+                                <i class="fas fa-id-card"></i>
+                                <div>
+                                    <span class="detail-label">Registration</span>
+                                    <span class="detail-value">202204007</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <span class="detail-label">Phone</span>
+                                    <span class="detail-value">Not provided</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <span class="detail-label">Email</span>
+                                    <span class="detail-value">mdsamrathosaain2003@gmail.com</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <span class="detail-label">Permanent Address</span>
+                                    <span class="detail-value">Kushtia</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <span class="detail-label">Current Address</span>
+                                    <span class="detail-value">Netrokona, TTC(area)</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <div>
+                                    <span class="detail-label">Department</span>
+                                    <span class="detail-value">CSE</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-calendar"></i>
+                                <div>
+                                    <span class="detail-label">Session</span>
+                                    <span class="detail-value">2022-23</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-venus-mars"></i>
+                                <div>
+                                    <span class="detail-label">Gender</span>
+                                    <span class="detail-value">Male</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-tint"></i>
+                                <div>
+                                    <span class="detail-label">Blood Group</span>
+                                    <span class="detail-value">A+</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Member 7: Tajri Tanha Biva -->
+<div class="gallery-item" data-member-id="7">
+    <div class="image-container">
+        <img src="assets/gallery6.jpg" alt="Tajri Tanha Biva">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery6.jpg" alt="Tajri Tanha Biva">
+                </div>
+                <div class="member-title">
+                    <h3>Tajri Tanha Biva</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">1813789988</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">tajritanha09@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Mohammadpur, Magura</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Satpai, Netrokona</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">Economics</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2024-25</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Female</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">B+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Member 8: Arsel Shaikh -->
+<div class="gallery-item" data-member-id="8">
+    <div class="image-container">
+        <img src="assets/gallery7.jpg" alt="Arsel Shaikh">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery7.jpg" alt="Arsel Shaikh">
+                </div>
+                <div class="member-title">
+                    <h3>Arsel Shaikh</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">smarsel318291@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Boira bajar, Khulna</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Rajur bajar, netrokona</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">Economics</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2024-25</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">AB+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Member 9: Avizeet Kumar Biswas -->
+<div class="gallery-item" data-member-id="9">
+    <div class="image-container">
+        <img src="assets/gallery8.jpg" alt="Avizeet Kumar Biswas">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery8.jpg" alt="Avizeet Kumar Biswas">
+                </div>
+                <div class="member-title">
+                    <h3>Avizeet Kumar Biswas</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">avizeetkumar949@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Chuadanga sadar, chuadanga</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Rajur Bazar, Netrokona</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">Economics</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2024-25</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">AB+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Member 10: S M Arsel -->
+<div class="gallery-item" data-member-id="10">
+    <div class="image-container">
+        <img src="assets/gallery9.jpg" alt="S M Arsel">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery9.jpg" alt="S M Arsel">
+                </div>
+                <div class="member-title">
+                    <h3>S M Arsel</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">smarsel1435@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Bagerhat, Khulna</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Rajur bajar, Netrokona</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">Economics</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2024-25</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">AB+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Member 11: Mahmudul Hasan Faysal -->
+<div class="gallery-item" data-member-id="11">
+    <div class="image-container">
+        <img src="assets/gallery10.jpg" alt="Mahmudul Hasan Faysal">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery10.jpg" alt="Mahmudul Hasan Faysal">
+                </div>
+                <div class="member-title">
+                    <h3>Mahmudul Hasan Faysal</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">202102006</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">mahmudulhasanfoysal464@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Satkhira</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Netrokona</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">English</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2021-22</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">B+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Member 12: Maryam Jamilah -->
+<div class="gallery-item" data-member-id="12">
+    <div class="image-container">
+        <img src="assets/gallery11.jpg" alt="Maryam Jamilah">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery11.jpg" alt="Maryam Jamilah">
+                </div>
+                <div class="member-title">
+                    <h3>Maryam Jamilah</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">Female</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">maryamjamilah@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Fakirhat, Bagerhat</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Satpai, Netrokona</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">English</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2023-24</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Female</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">O+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Member 13: Rukaia Hossain Anika -->
+<div class="gallery-item" data-member-id="13">
+    <div class="image-container">
+        <img src="assets/gallery12.jpg" alt="Rukaia Hossain Anika">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery12.jpg" alt="Rukaia Hossain Anika">
+                </div>
+                <div class="member-title">
+                    <h3>Rukaia Hossain Anika</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">Female</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">hossainanika57@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Road no:2, house no:c-48, housing state, Boyra, Khulna</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">TTC, Rajur bazar, Netrokona</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">English</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2023-24</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Female</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">B+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Member 14: Mehedi Hasan -->
+<div class="gallery-item" data-member-id="14">
+    <div class="image-container">
+        <img src="assets/gallery13.jpg" alt="Mehedi Hasan">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery13.jpg" alt="Mehedi Hasan">
+                </div>
+                <div class="member-title">
+                    <h3>Mehedi Hasan</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">202302023</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">mahirmehedi005@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Koyra, Khulna</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Netrokona</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">English</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2023-24</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">O+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Member 15: (Special Character Name) -->
+<div class="gallery-item" data-member-id="15">
+    <div class="image-container">
+        <img src="assets/gallery14.jpg" alt="Special Character Name">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery14.jpg" alt="Special Character Name">
+                </div>
+                <div class="member-title">
+                    <h3>Special Character Name</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">Female</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">goetredam2708@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Tularampur, Narail, Khulna</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Razur bazar, Netrokona</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">English</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2024-25</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Female</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">A+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Member 16: Nazmus Sakib -->
+<div class="gallery-item" data-member-id="16">
+    <div class="image-container">
+        <img src="assets/gallery15.jpg" alt="Nazmus Sakib">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery15.jpg" alt="Nazmus Sakib">
+                </div>
+                <div class="member-title">
+                    <h3>Nazmus Sakib</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">202204028</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">sakibarnab007@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Navaron, Jashore</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Rajur Bazar, Netrokona</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">CSE</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2022-23</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">O+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Member 17: Farhan Jaman -->
+<div class="gallery-item" data-member-id="17">
+    <div class="image-container">
+        <img src="assets/gallery16.jpg" alt="Farhan Jaman">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery16.jpg" alt="Farhan Jaman">
+                </div>
+                <div class="member-title">
+                    <h3>Farhan Jaman</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">202304011</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">jfarhan242@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">49, abdulhalim road, Stadiumpara, Jashore</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">49, abdulhalim road, Stadiumpara, Jashore</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">CSE</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2023-24</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">B+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Member 18: Himaloy Das -->
+<div class="gallery-item" data-member-id="18">
+    <div class="image-container">
+        <img src="assets/gallery17.jpg" alt="Himaloy Das">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery17.jpg" alt="Himaloy Das">
+                </div>
+                <div class="member-title">
+                    <h3>Himaloy Das</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">1813751789</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">himaloydas05@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Mahajon, Kalia, Narail, Khulna</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Mahajon, kalia, Narail, Kulna</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">CSE</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2024-25</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">B+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Member 19: Sazim Biswas Ratul -->
+<div class="gallery-item" data-member-id="19">
+    <div class="image-container">
+        <img src="assets/gallery18.jpg" alt="Sazim Biswas Ratul">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery18.jpg" alt="Sazim Biswas Ratul">
+                </div>
+                <div class="member-title">
+                    <h3>Sazim Biswas Ratul</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">sajimbiswasratul@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Bheramara, Kushtia</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Rajur Bazar, Netrokona</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">CSE</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2024-25</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">O+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Member 20: Mir Safoan -->
+<div class="gallery-item" data-member-id="20">
+    <div class="image-container">
+        <img src="assets/gallery19.jpg" alt="Mir Safoan">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery19.jpg" alt="Mir Safoan">
+                </div>
+                <div class="member-title">
+                    <h3>Mir Safoan</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">201803005</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">mir.safoan.128@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">124, B K Roy Road, Khulna</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Mele Student hall, Satpai</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">Economics</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2018-19</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">B+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Member 21: Md Rakibul Islam -->
+<div class="gallery-item" data-member-id="21">
+    <div class="image-container">
+        <img src="assets/gallery20.jpg" alt="Md Rakibul Islam">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery20.jpg" alt="Md Rakibul Islam">
+                </div>
+                <div class="member-title">
+                    <h3>Md Rakibul Islam</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">202103027</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">rakibul61islam@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Hazrahati, Shalikha, Magura</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Newtown, Netrokona Shadar, Netrokona</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">Economics</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2021-22</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">B+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Member 22: Zannatul Ferdus Jaba -->
+<div class="gallery-item" data-member-id="22">
+    <div class="image-container">
+        <img src="assets/gallery21.jpg" alt="Zannatul Ferdus Jaba">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery21.jpg" alt="Zannatul Ferdus Jaba">
+                </div>
+                <div class="member-title">
+                    <h3>Zannatul Ferdus Jaba</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">202203005</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">zannatulferdusjaba@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Kaligong, Jhenaidah</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Nagra, Netrokona</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">Economics</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2022-23</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Female</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">O+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Member 23: Special Character 2 -->
+<div class="gallery-item" data-member-id="23">
+    <div class="image-container">
+        <img src="assets/gallery22.jpg" alt="Special Character 2">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery22.jpg" alt="Special Character 2">
+                </div>
+                <div class="member-title">
+                    <h3>Special Character 2</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">abidhasanbadol3@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">খালিশপুর, হাউজিং এস্টেট, খুলনা</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">নিউটাউন, নেত্রকোনা সদর,নেত্রকোনা।</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">English</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2024-25</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">B+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Member 24: Jannatul afrin liza -->
+<div class="gallery-item" data-member-id="24">
+    <div class="image-container">
+        <img src="assets/gallery23.jpg" alt="Jannatul afrin liza">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery23.jpg" alt="Jannatul afrin liza">
+                </div>
+                <div class="member-title">
+                    <h3>Jannatul afrin liza</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">Female</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">jannatulafrin201@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Kalishonkorpur kushtia</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Kalishonkorpur</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">Economics</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2024-25</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Female</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">B+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Member 25: Sajib Mojumder -->
+<div class="gallery-item" data-member-id="25">
+    <div class="image-container">
+        <img src="assets/gallery24.jpg" alt="Sajib Mojumder">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery24.jpg" alt="Sajib Mojumder">
+                </div>
+                <div class="member-title">
+                    <h3>Sajib Mojumder</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">sajibmojumdersajib@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Magura, Khulna</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Railcrossing, Satpai. (Boys hall)</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">Bengla</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2021-22</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">A+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Member 26: Sazidur Rahman -->
+<div class="gallery-item" data-member-id="26">
+    <div class="image-container">
+        <img src="assets/gallery25.jpg" alt="Sazidur Rahman">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery25.jpg" alt="Sazidur Rahman">
+                </div>
+                <div class="member-title">
+                    <h3>Sazidur Rahman</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">sazidurrahman206@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Kushtia Sadar</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Netrokona</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">Bengla</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2022-23</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Male</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">AB+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Member 27: Eshrat Jahan Sneha -->
+<div class="gallery-item" data-member-id="27">
+    <div class="image-container">
+        <img src="assets/gallery26.jpg" alt="Eshrat Jahan Sneha">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery26.jpg" alt="Eshrat Jahan Sneha">
+                </div>
+                <div class="member-title">
+                    <h3>Eshrat Jahan Sneha</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">Female</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">eshretjhahan@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">Debhata, Satkhira</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">Debhata, Satkhira</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">Bengla</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2024-25</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Female</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">AB+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Member 28: Special Character 3 -->
+<div class="gallery-item" data-member-id="28">
+    <div class="image-container">
+        <img src="assets/gallery27.jpg" alt="Special Character 3">
+    </div>
+    <div class="gallery-overlay">
+        <i class="fas fa-user"></i>
+    </div>
+    <div class="member-info-panel">
+        <div class="member-info-content">
+            <div class="member-header">
+                <div class="member-avatar">
+                    <img src="assets/gallery27.jpg" alt="Special Character 3">
+                </div>
+                <div class="member-title">
+                    <h3>Special Character 3</h3>
+                    <p class="member-position">Member</p>
+                </div>
+            </div>
+            <div class="member-details">
+                <div class="detail-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span class="detail-label">Registration</span>
+                        <span class="detail-value">Female</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <span class="detail-label">Phone</span>
+                        <span class="detail-value">Not provided</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <span class="detail-label">Email</span>
+                        <span class="detail-value">azrunchoiti208@gmail.com</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Permanent Address</span>
+                        <span class="detail-value">মোছাঃ আযরুন রহমান চৈতি</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <span class="detail-label">Current Address</span>
+                        <span class="detail-value">ঝিনাইদহ</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <span class="detail-label">Department</span>
+                        <span class="detail-value">Bengla</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <div>
+                        <span class="detail-label">Session</span>
+                        <span class="detail-value">2024-25</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-venus-mars"></i>
+                    <div>
+                        <span class="detail-label">Gender</span>
+                        <span class="detail-value">Female</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-tint"></i>
+                    <div>
+                        <span class="detail-label">Blood Group</span>
+                        <span class="detail-value">A+</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>  
+
+
+
+
+
+        </div>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">We'd love to hear from you</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Address</h3>
+                            <p>Add your address here<br>Khulna, Bangladesh</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>+880 XXXX-XXXXXX<br>+880 XXXX-XXXXXX</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>info@khulnaassociation.org<br>support@khulnaassociation.org</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <!-- Replace with your footer logo -->
+                        <img src="assets/logo-white.png" alt="Khulna Association">
+                        <h3>Khulna Association</h3>
+                    </div>
+                    <p>Building stronger community bonds and preserving our cultural heritage for future generations.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#members">Members</a></li>
+                        <li><a href="#events">Events</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Membership</a></li>
+                        <li><a href="#">Events</a></li>
+                        <li><a href="#">Community Programs</a></li>
+                        <li><a href="#">Volunteer</a></li>
+                        <li><a href="#">Donations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get updates on our events and activities.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Khulna Association. All rights reserved. | Designed with <i class="fas fa-heart"></i> for our community</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Add Member Modal -->
+    <div class="modal" id="addMemberModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Add New Member</h2>
+            <form id="addMemberForm">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="memberName">Full Name *</label>
+                        <input type="text" id="memberName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="memberEmail">Email *</label>
+                        <input type="email" id="memberEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="memberPhone">Phone *</label>
+                        <input type="tel" id="memberPhone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="memberPosition">Position</label>
+                        <input type="text" id="memberPosition">
+                    </div>
+                    <div class="form-group">
+                        <label for="memberJoinDate">Join Date</label>
+                        <input type="date" id="memberJoinDate">
+                    </div>
+                    <div class="form-group">
+                        <label for="memberType">Member Type</label>
+                        <select id="memberType">
+                            <option value="general">General Member</option>
+                            <option value="committee">Committee Member</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="memberAddress">Address</label>
+                        <textarea id="memberAddress" rows="3"></textarea>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="memberPhoto">Photo URL</label>
+                        <input type="url" id="memberPhoto" placeholder="https://example.com/photo.jpg">
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" id="cancelBtn">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Add Member</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating Action Button -->
+    <button class="fab" id="addMemberBtn">
+        <i class="fas fa-plus"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
